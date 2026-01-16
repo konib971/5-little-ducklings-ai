@@ -1,0 +1,197 @@
+{
+  "source_video": "5 little ducklings.mp4",
+  "original_duration": 134.76,
+  "planned_duration": 135,
+  "segment_count": 21,
+  "segments": [
+    {
+      "segment_id": "1a",
+      "source_scene": 1,
+      "source_time": "0.0s - 5.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene1a_start.jpg",
+      "keyframe_end": "scene1a_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "1b",
+      "source_scene": 1,
+      "source_time": "5.0s - 10.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene1b_start.jpg",
+      "keyframe_end": "scene1b_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "1c",
+      "source_scene": 1,
+      "source_time": "10.0s - 15.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene1c_start.jpg",
+      "keyframe_end": "scene1c_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "1d",
+      "source_scene": 1,
+      "source_time": "15.0s - 20.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene1d_start.jpg",
+      "keyframe_end": "scene1d_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "1e",
+      "source_scene": 1,
+      "source_time": "20.0s - 25.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene1e_start.jpg",
+      "keyframe_end": "scene1e_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "2a",
+      "source_scene": 2,
+      "source_time": "25.0s - 31.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene2a_start.jpg",
+      "keyframe_end": "scene2a_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "2b",
+      "source_scene": 2,
+      "source_time": "31.0s - 37.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene2b_start.jpg",
+      "keyframe_end": "scene2b_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "2c",
+      "source_scene": 2,
+      "source_time": "37.0s - 43.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene2c_start.jpg",
+      "keyframe_end": "scene2c_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "2d",
+      "source_scene": 2,
+      "source_time": "43.0s - 49.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene2d_start.jpg",
+      "keyframe_end": "scene2d_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "2e",
+      "source_scene": 2,
+      "source_time": "49.0s - 55.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene2e_start.jpg",
+      "keyframe_end": "scene2e_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "3",
+      "source_scene": 3,
+      "source_time": "55.0s - 65.0s",
+      "output_duration": 10,
+      "keyframe_start": "scene3_start.jpg",
+      "keyframe_end": "scene3_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "4a",
+      "source_scene": 4,
+      "source_time": "65.0s - 71.7s",
+      "output_duration": 7,
+      "keyframe_start": "scene4a_start.jpg",
+      "keyframe_end": "scene4a_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "4b",
+      "source_scene": 4,
+      "source_time": "71.7s - 78.3s",
+      "output_duration": 7,
+      "keyframe_start": "scene4b_start.jpg",
+      "keyframe_end": "scene4b_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "4c",
+      "source_scene": 4,
+      "source_time": "78.3s - 85.0s",
+      "output_duration": 7,
+      "keyframe_start": "scene4c_start.jpg",
+      "keyframe_end": "scene4c_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "5a",
+      "source_scene": 5,
+      "source_time": "85.0s - 92.5s",
+      "output_duration": 6,
+      "keyframe_start": "scene5a_start.jpg",
+      "keyframe_end": "scene5a_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "5b",
+      "source_scene": 5,
+      "source_time": "92.5s - 100.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene5b_start.jpg",
+      "keyframe_end": "scene5b_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "6a",
+      "source_scene": 6,
+      "source_time": "100.0s - 107.5s",
+      "output_duration": 10,
+      "keyframe_start": "scene6a_start.jpg",
+      "keyframe_end": "scene6a_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "6b",
+      "source_scene": 6,
+      "source_time": "107.5s - 115.0s",
+      "output_duration": 5,
+      "keyframe_start": "scene6b_start.jpg",
+      "keyframe_end": "scene6b_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "7a",
+      "source_scene": 7,
+      "source_time": "115.0s - 122.5s",
+      "output_duration": 6,
+      "keyframe_start": "scene7a_start.jpg",
+      "keyframe_end": "scene7a_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "7b",
+      "source_scene": 7,
+      "source_time": "122.5s - 130.0s",
+      "output_duration": 6,
+      "keyframe_start": "scene7b_start.jpg",
+      "keyframe_end": "scene7b_end.jpg",
+      "prompt": ""
+    },
+    {
+      "segment_id": "8",
+      "source_scene": 8,
+      "source_time": "130.0s - 135.0s",
+      "output_duration": 5,
+      "keyframe_start": "scene8_start.jpg",
+      "keyframe_end": "scene8_end.jpg",
+      "prompt": ""
+    }
+  ]
+}

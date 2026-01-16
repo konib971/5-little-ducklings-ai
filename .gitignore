@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+
+# Generated videos (too large for git)
+generated-videos/*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large video files
+*.mp4
+*.mov
+*.MOV
+!generated-videos/.gitkeep
+
+# Large screen recordings
+Video-analyze/*.mov
+Video-analyze/*.MOV
+WhatsApp*/*.mov
+WhatsApp*/*.MOV
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,133 @@
+{
+  "project": "5 Little Ducklings - Missing Keyframes",
+  "total_images_needed": 12,
+  "output_folder": "ducklings-keyframes/",
+
+  "global_style_suffix": "3D CGI animation, Pixar Illumination style, soft glossy textures, vibrant saturated colors, soft ambient lighting, cute exaggerated proportions, child-friendly aesthetic, 16:9 aspect ratio, 1080p quality --ar 16:9 --style raw --v 6.1",
+
+  "character_definitions": {
+    "mother_duck": "large white duck with plump rounded body, purple eyes, orange beak, wearing light blue wide-brim sun hat with yellow ribbon band, red polka-dot bandana neckerchief",
+    "duckling": "tiny yellow duckling with oversized round head, large green eyes with pink eye shadow markings, small red beak, yellow feather tuft on top of head, orange webbed feet",
+    "baby_human": "chubby animated baby with large round head, big green eyes, brown hair tuft, pink skin, wearing pink swim shorts with cyan waistband"
+  },
+
+  "environment_definition": "tranquil pond with reflective green-tinted water, green lily pads with purple-pink lotus flowers, brown cattails reeds, rolling green hills background, rounded stylized green trees, bright blue sky with fluffy white clouds",
+
+  "missing_images": [
+    {
+      "filename": "scene3_start.jpg",
+      "scene": "Multiple Ducklings Swimming - Start",
+      "midjourney_prompt": "Wide shot of three tiny yellow ducklings with oversized heads, large green eyes with pink markings, small red beaks, yellow tufts, swimming together in center of tranquil pond. Large white mother duck with purple eyes, light blue sun hat with yellow ribbon, red polka-dot bandana visible on left side. Green reflective water with lily pads and purple lotus flowers. Rolling green hills and rounded trees in background. Bright daylight. 3D CGI animation, Pixar Illumination style, vibrant saturated colors, soft shadows, child-friendly aesthetic --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation scene: Wide shot of three cute yellow baby ducklings with big green eyes, pink eye markings, and red beaks swimming together in a peaceful pond. A white mother duck wearing a light blue sun hat and red polka-dot bandana watches from the left. Green water with lily pads and purple lotus flowers. Green hills and stylized trees in background. Bright cheerful lighting. Child-friendly animation style.",
+      "ideogram_prompt": "Three tiny yellow ducklings with green eyes and red beaks swimming in pond center, mother duck with blue hat watching from side, lily pads, lotus flowers, green hills background, 3D Pixar animation style, bright colors, 16:9"
+    },
+    {
+      "filename": "scene3_end.jpg",
+      "scene": "Multiple Ducklings Swimming - End (Bird's Eye)",
+      "midjourney_prompt": "Bird's eye view top-down shot of three tiny yellow ducklings with green eyes and red beaks swimming in different directions across tranquil pond, each leaving gentle ripple trails behind them. Large white mother duck with light blue hat and red bandana watching from pond edge. Green water surface with scattered lily pads and purple lotus flowers creating pattern. 3D CGI animation, Pixar style, vibrant colors, soft lighting --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar animation, bird's eye view: Three yellow baby ducklings with green eyes swimming in different directions across a pond, leaving ripple trails. White mother duck with blue hat at the edge watching. Green water with lily pads and purple flowers scattered across surface. Top-down perspective. Bright cheerful colors.",
+      "ideogram_prompt": "Bird's eye view, three yellow ducklings swimming different directions with ripple trails, mother duck at edge, lily pads pattern on green water, 3D Pixar animation, top-down perspective, 16:9"
+    },
+    {
+      "filename": "scene5_start.jpg",
+      "scene": "Water Slide Fun - Start",
+      "midjourney_prompt": "Side view of pink inflatable water slide with green trim edge near pond. Two tiny yellow ducklings with green eyes, red beaks, yellow tufts standing at TOP of slide, excited expressions, ready to slide down. Chubby animated baby with green eyes, brown hair tuft, pink shorts with cyan waistband standing beside slide pointing excitedly. Green grass, pond water visible at slide bottom. Bright sunny day. 3D CGI Pixar Illumination animation style, vibrant colors --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: Side view of a pink inflatable water slide with green edges. Two cute yellow ducklings with green eyes and red beaks at the top of the slide, looking excited. A chubby baby character with green eyes, brown hair, wearing pink shorts with cyan band stands next to the slide pointing. Pond visible at bottom. Bright sunny day, vibrant colors.",
+      "ideogram_prompt": "Pink water slide, two yellow ducklings at top ready to slide, baby in pink shorts pointing beside slide, pond at bottom, sunny day, 3D Pixar animation style, 16:9"
+    },
+    {
+      "filename": "scene5_end.jpg",
+      "scene": "Water Slide Fun - End",
+      "midjourney_prompt": "Side view of pink inflatable water slide with green trim. Two tiny yellow ducklings with green eyes and red beaks splashing into pond water at BOTTOM of slide, water splash effect around them, joyful expressions. Chubby animated baby with green eyes, brown hair, pink shorts with cyan band clapping hands excitedly. Dynamic water splash particles. Bright sunny day. 3D CGI Pixar animation style, vibrant colors, action moment --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: Two yellow ducklings splashing into pond water at the bottom of a pink water slide, water droplets spraying around them. A chubby baby with green eyes and pink shorts clapping nearby. Dynamic splash effect. Joyful expressions. Bright sunny lighting, vibrant colors.",
+      "ideogram_prompt": "Two yellow ducklings splashing into water at bottom of pink slide, water splash effect, baby clapping, dynamic action moment, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene6_start.jpg",
+      "scene": "Beach Ball Play - Start",
+      "midjourney_prompt": "Medium shot of single tiny yellow duckling with oversized head, large green eyes with pink markings, small red beak, yellow tuft, floating in pond water looking UP at sky. Colorful striped beach ball with orange, yellow, pink, purple stripes floating in air above duckling. Green reflective water, lily pads, cattails reeds in background. Soft daylight. 3D CGI Pixar animation style, playful atmosphere, vibrant colors --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: A cute yellow duckling with big green eyes and red beak floating in pond water, looking up at a colorful beach ball (orange, yellow, pink, purple stripes) bouncing above. Lily pads and reeds in background. Green reflective water. Playful mood, soft lighting, vibrant colors.",
+      "ideogram_prompt": "Yellow duckling in pond looking up at colorful striped beach ball above, lily pads, reeds, playful mood, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene6_end.jpg",
+      "scene": "Beach Ball Play - End",
+      "midjourney_prompt": "Medium shot of single tiny yellow duckling with large green eyes, red beak, yellow tuft, floating in pond water with tiny wings stretched UPWARD reaching for colorful striped beach ball (orange, yellow, pink, purple) just above. Excited happy expression, eyes wide. Green reflective water, lily pads visible. Playful energy. 3D CGI Pixar animation style, dynamic pose, vibrant colors --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: A yellow duckling with green eyes reaching up with tiny wings toward a colorful beach ball above. Excited expression, stretching upward. Pond water with lily pads. Dynamic playful pose. Vibrant colors, soft lighting.",
+      "ideogram_prompt": "Yellow duckling reaching wings up toward colorful beach ball, excited expression, pond water, dynamic pose, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene8_start.jpg",
+      "scene": "Happy Reunion - Start (Mother Searching)",
+      "midjourney_prompt": "Medium shot of large white mother duck with purple eyes, orange beak, wearing light blue sun hat with yellow ribbon, red polka-dot bandana, swimming ALONE in pond with WORRIED concerned expression, looking around searching. Afternoon lighting with slightly longer shadows. Green water with lily pads and lotus flowers. Cattails reeds framing scene. Emotional atmosphere. 3D CGI Pixar animation style, soft colors --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: A white mother duck wearing a light blue sun hat and red polka-dot bandana swimming alone in a pond, looking worried and searching around. Purple eyes show concern. Afternoon light with gentle shadows. Lily pads and lotus flowers in water. Emotional mood.",
+      "ideogram_prompt": "White mother duck with blue hat and red bandana swimming alone, worried expression searching, afternoon light, pond with lily pads, emotional mood, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene8_end.jpg",
+      "scene": "Happy Reunion - End",
+      "midjourney_prompt": "Medium shot of large white mother duck with purple eyes, light blue sun hat with yellow ribbon, red polka-dot bandana, SMILING happily surrounded by FIVE tiny yellow ducklings with green eyes and red beaks swimming around her in pond. Golden hour warm lighting. Green water with lily pads and purple lotus flowers. Joy and relief expression. Heartwarming family scene. 3D CGI Pixar animation style, warm vibrant colors --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: Happy white mother duck with blue sun hat and red bandana smiling, surrounded by five cute yellow ducklings with green eyes swimming around her in a pond. Golden hour warm lighting. Lily pads and lotus flowers. Joyful heartwarming family reunion scene. Warm vibrant colors.",
+      "ideogram_prompt": "Happy mother duck with blue hat surrounded by five yellow ducklings, golden hour lighting, pond with lily pads, joyful family reunion, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene9_start.jpg",
+      "scene": "Flying Ducklings - Start",
+      "midjourney_prompt": "Low angle shot looking UP at bright blue sky with fluffy white clouds. Two tiny yellow ducklings with green eyes, red beaks, yellow tufts ENTERING frame from bottom left corner, wings spread wide open, beginning to fly across sky. Joyful excited expressions. Dynamic flight pose. 3D CGI Pixar animation style, vibrant blue sky, sense of movement and freedom --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: Low angle view of bright blue sky with white clouds. Two yellow ducklings with green eyes and red beaks flying into frame from bottom left, wings spread wide. Joyful expressions. Dynamic flying pose. Sense of freedom and movement. Vibrant colors.",
+      "ideogram_prompt": "Two yellow ducklings flying into frame from bottom left, wings spread, blue sky with white clouds, low angle, dynamic flight, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene9_end.jpg",
+      "scene": "Flying Ducklings - End",
+      "midjourney_prompt": "Low angle shot looking UP at bright blue sky with fluffy white clouds. Two tiny yellow ducklings with green eyes, red beaks, yellow tufts positioned in upper right area of frame, having flown across sky, wings still spread. One duckling slightly higher than other. Happy joyful expressions. 3D CGI Pixar animation style, vibrant blue, triumphant feeling --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: Low angle view of blue sky with white clouds. Two yellow ducklings with green eyes in upper right of frame, wings spread, one slightly higher than the other. Happy expressions after flying across sky. Triumphant joyful mood. Vibrant blue sky.",
+      "ideogram_prompt": "Two yellow ducklings in upper right of sky, wings spread, one higher than other, blue sky with clouds, triumphant mood, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene10_start.jpg",
+      "scene": "Final Aerial Shot - Start",
+      "midjourney_prompt": "High bird's eye aerial view looking down at pond. White mother duck with light blue hat leading FIVE tiny yellow ducklings swimming in V formation. Pink inflatable water slide visible at pond edge. Green lily pads and purple lotus flowers creating decorative pattern on water surface. Green grass surrounding pond. Rolling hills visible. Golden hour lighting. 3D CGI Pixar animation style, peaceful composition --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: High aerial bird's eye view of pond. White mother duck with blue hat leading five yellow ducklings in swimming formation. Pink water slide at edge. Lily pads and lotus flowers on green water. Surrounding green grass and hills. Golden hour peaceful lighting. Satisfying composition.",
+      "ideogram_prompt": "Aerial view of pond, mother duck leading five ducklings in formation, pink slide at edge, lily pads pattern, golden hour, 3D Pixar animation, 16:9"
+    },
+    {
+      "filename": "scene10_end.jpg",
+      "scene": "Final Aerial Shot - End (Wider)",
+      "midjourney_prompt": "Very high bird's eye aerial view, WIDER than before, showing entire pond surrounded by rolling green hills. White mother duck and five tiny yellow ducklings visible as small figures swimming together in pond center. Pink water slide, beach umbrella, cattails all visible around pond edges. Lily pads and lotus flowers dotting water. Peaceful golden hour sunset lighting. Establishing shot feeling. 3D CGI Pixar animation style, cinematic wide composition, warm colors --ar 16:9 --style raw --v 6.1",
+      "dalle_prompt": "3D Pixar-style animation: Very wide aerial view showing entire pond surrounded by green hills. Mother duck and five ducklings as small figures swimming in center. Pink slide, umbrella, cattails around edges. Lily pads on water. Golden hour sunset lighting. Peaceful cinematic ending composition. Warm colors.",
+      "ideogram_prompt": "Very wide aerial view, entire pond with hills around, mother duck and ducklings tiny in center, pink slide visible, golden sunset, cinematic ending, 3D Pixar animation, 16:9"
+    }
+  ],
+
+  "generation_order": [
+    "scene3_start.jpg",
+    "scene3_end.jpg",
+    "scene5_start.jpg",
+    "scene5_end.jpg",
+    "scene6_start.jpg",
+    "scene6_end.jpg",
+    "scene8_start.jpg",
+    "scene8_end.jpg",
+    "scene9_start.jpg",
+    "scene9_end.jpg",
+    "scene10_start.jpg",
+    "scene10_end.jpg"
+  ],
+
+  "recommended_tools": {
+    "best_for_consistency": "Midjourney v6.1 with --style raw",
+    "best_for_api": "DALL-E 3 via OpenAI API",
+    "free_option": "Ideogram (ideogram.ai)",
+    "tip": "Generate all 12 images with the SAME tool for style consistency"
+  },
+
+  "quality_checklist": [
+    "Mother duck: BLUE hat (not any other color), RED polka-dot bandana",
+    "Ducklings: GREEN eyes (not blue), RED beak (not orange)",
+    "Baby: PINK shorts with CYAN band",
+    "All images: 16:9 aspect ratio",
+    "Style: Consistent 3D Pixar look across all images",
+    "Lighting: Match the scene description (daylight vs golden hour)"
+  ]
+}

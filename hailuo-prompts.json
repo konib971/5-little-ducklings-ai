@@ -1,0 +1,137 @@
+{
+  "project": "5 Little Ducklings Recreation",
+  "target_platform": "Hailuo AI",
+  "video_settings": {
+    "duration": "5-6 seconds per segment",
+    "fps": 24,
+    "aspect_ratio": "16:9",
+    "resolution": "1080p"
+  },
+
+  "global_style_prompt": "3D CGI animation, Pixar/Illumination style, soft glossy textures, vibrant saturated colors, child-friendly aesthetic, soft ambient lighting with gentle shadows, exaggerated cute character proportions with big heads and big eyes",
+
+  "character_lock": {
+    "mother_duck": "Large white duck with plump rounded body, grey-white head feathers, large purple eyes, orange-yellow beak, wearing light blue wide-brim sun hat with yellow ribbon band, red polka-dot bandana neckerchief around neck",
+    "duckling": "Tiny yellow-orange duckling with oversized round head, large green eyes with pink/mauve eye shadow markings, small red beak, yellow feather tuft on top of head, small orange webbed feet, cute chubby body",
+    "baby_human": "Chubby animated baby with large round head, big green eyes, brown hair tuft, pink skin, wearing pink swim shorts with cyan/turquoise waistband"
+  },
+
+  "environment_lock": {
+    "pond": "Tranquil pond with reflective green-tinted water, green lily pads with purple-pink lotus flowers, brown cattails/reeds around edges, rolling green hills background, rounded stylized green trees, bright blue sky with fluffy white clouds"
+  },
+
+  "segments": [
+    {
+      "segment_id": 1,
+      "scene": "Pond Introduction",
+      "duration": "5 seconds",
+      "start_frame": "scene1_start.jpg",
+      "end_frame": "scene1_end.jpg",
+      "prompt": "Wide shot, gentle camera push forward. A tiny yellow duckling with oversized head, large green eyes, pink eye markings, and red beak swims happily in a tranquil pond. Pink dolphin fountain statue sprays an arc of crystal water in the background. Lily pads and purple lotus flowers dot the reflective green water. Rolling green hills and rounded trees in the distance. Bright cheerful daylight. 3D Pixar-style animation, vibrant colors, soft shadows. The duckling paddles forward creating gentle ripples.",
+      "motion_notes": "Duckling moves LEFT to RIGHT, continuous paddling motion, water ripples expanding",
+      "avoid": "Static poses, freeze frames, sudden stops"
+    },
+    {
+      "segment_id": 2,
+      "scene": "Mother Duck Appears",
+      "duration": "5 seconds",
+      "start_frame": "scene2_start.jpg",
+      "end_frame": "scene2_end.jpg",
+      "prompt": "Medium shot, slight pan right. A large white mother duck wearing a light blue sun hat with yellow ribbon and red polka-dot bandana swims gracefully through the pond. A tiny yellow duckling with green eyes and red beak follows beside her. Cattails and reeds frame the scene. Water reflections shimmer. Green hills and stylized trees in background. Soft even lighting. 3D CGI Pixar-style animation. Both ducks paddle in sync, moving together through the calm water.",
+      "motion_notes": "Mother and duckling swim together RIGHT direction, synchronized paddling",
+      "character_relationship": "Duckling stays close to mother, following her lead"
+    },
+    {
+      "segment_id": 3,
+      "scene": "Multiple Ducklings Swimming",
+      "duration": "5 seconds",
+      "prompt": "Wide shot, slow crane up to top-down view. Three tiny yellow ducklings with green eyes and red beaks swim playfully in the pond, spreading out in different directions. Water ripples trail behind each duckling. Lily pads and lotus flowers scattered across the water. Mother duck watches from the side. Bright daylight, cheerful atmosphere. 3D animated style with soft textures.",
+      "motion_notes": "Ducklings spread outward from center, each creating their own ripple trail",
+      "camera": "Starts medium, gradually transitions to bird's eye view"
+    },
+    {
+      "segment_id": 4,
+      "scene": "Playground Bouncing",
+      "duration": "5 seconds",
+      "start_frame": "scene4_start.jpg",
+      "end_frame": "scene4_end.jpg",
+      "prompt": "Medium shot, slight bounce with subjects. Two tiny yellow ducklings with green eyes bounce joyfully on a pink inflatable surface. One duckling jumps higher, wings spread, eyes closed in delight. Pink and yellow beach umbrella visible in background. Green hills and trees beyond. Bright sunny day. 3D Pixar-style animation, vibrant pink and yellow colors, bouncy playful motion.",
+      "motion_notes": "Continuous bouncing rhythm, ducklings alternate high/low, playful energy",
+      "physics": "Bouncy, springy motion, slight squash and stretch on landing"
+    },
+    {
+      "segment_id": 5,
+      "scene": "Water Slide Fun",
+      "duration": "5 seconds",
+      "prompt": "Side view, tracking shot following subjects. Two yellow ducklings slide head-first down a pink inflatable water slide with green trim. A chubby animated baby with brown hair tuft and pink swim shorts watches excitedly from beside the slide. Water splashes at the bottom where slide meets pond. Bright cheerful lighting. 3D CGI animation style.",
+      "motion_notes": "Ducklings slide DOWN continuously, baby claps or points, water splash at end",
+      "action_sequence": "Sliding → Splash → Ducklings pop up in water"
+    },
+    {
+      "segment_id": 6,
+      "scene": "Beach Ball Play",
+      "duration": "5 seconds",
+      "prompt": "Medium shot, gentle sway tracking ball. A tiny yellow duckling with green eyes looks up at a colorful beach ball (orange, yellow, pink, purple stripes) bouncing above. The duckling reaches up with tiny wings. Pond water reflects the scene. Lily pads and reeds in background. Soft daylight. 3D animated style, playful energy.",
+      "motion_notes": "Ball bounces up and down, duckling follows with head movement, reaches upward",
+      "physics": "Beach ball has floaty, light bounce physics"
+    },
+    {
+      "segment_id": 7,
+      "scene": "Mother Searching",
+      "duration": "5 seconds",
+      "prompt": "Medium shot, slow pan. A large white mother duck with blue sun hat and red polka-dot bandana turns her head left and right with a worried expression. She swims slowly through the pond, looking for her ducklings. Purple eyes show concern. Lily pads and reeds surround her. Afternoon lighting with longer shadows. 3D Pixar-style animation.",
+      "motion_notes": "Mother duck head turns side to side (searching motion), slow forward swim",
+      "emotion": "Worried, searching, maternal concern"
+    },
+    {
+      "segment_id": 8,
+      "scene": "Happy Reunion",
+      "duration": "5 seconds",
+      "start_frame": "scene7_start.jpg",
+      "end_frame": "scene7_end.jpg",
+      "prompt": "Medium shot, gentle push in. A chubby animated baby with green eyes and pink shorts, and a white mother duck with blue hat and red bandana, swim together in the pond. The baby points happily at something offscreen while mother duck smiles. Water reflections shimmer. Green lily pads and purple flowers around them. Warm golden-hour lighting. 3D CGI animation, heartwarming scene.",
+      "motion_notes": "Baby gestures excitedly, mother duck looks pleased, both gently floating",
+      "emotion": "Joy, relief, togetherness"
+    },
+    {
+      "segment_id": 9,
+      "scene": "Flying Ducklings",
+      "duration": "5 seconds",
+      "prompt": "Low angle shot looking up at sky, dynamic camera. Two tiny yellow ducklings with green eyes and red beaks fly joyfully through bright blue sky with fluffy white clouds. Wings spread wide, happy expressions, one duckling slightly higher than the other. Vibrant blue background. 3D Pixar-style animation with dynamic movement.",
+      "motion_notes": "Ducklings soar upward and across frame, wings flapping, playful aerial movement",
+      "camera": "Slight rotation to add dynamism"
+    },
+    {
+      "segment_id": 10,
+      "scene": "Final Aerial Shot",
+      "duration": "5 seconds",
+      "prompt": "High aerial shot, slow pull back. Bird's eye view of the entire pond with mother duck, five yellow ducklings, and baby swimming together in formation. Lily pads and lotus flowers create patterns on the green water. Pink water slide visible at pond edge. Rolling green hills surround the pond. Peaceful golden-hour lighting. 3D animated style, satisfying ending composition.",
+      "motion_notes": "All characters swim in gentle formation, camera slowly rises and pulls back",
+      "emotion": "Peaceful, complete, happy ending"
+    }
+  ],
+
+  "transition_strategy": {
+    "method": "Overlap frames with crossfade",
+    "overlap_duration": "0.5 seconds",
+    "ffmpeg_command": "ffmpeg -i seg1.mp4 -i seg2.mp4 -filter_complex '[0:v][1:v]xfade=transition=fade:duration=0.5:offset=4.5' output.mp4",
+    "notes": [
+      "Extract end frame of segment N at 4.5 seconds",
+      "Use as start frame for segment N+1",
+      "Apply 0.5s crossfade in post-processing",
+      "Ensure motion direction is consistent between segments"
+    ]
+  },
+
+  "quality_checklist": [
+    "Mother duck MUST have blue hat with yellow ribbon",
+    "Mother duck MUST have red polka-dot bandana",
+    "Ducklings MUST have green eyes (not blue or black)",
+    "Ducklings MUST have red beak (not orange or yellow)",
+    "Ducklings MUST have yellow tuft on head",
+    "Baby MUST have pink shorts with cyan band",
+    "Water MUST be green-tinted with reflections",
+    "NO freeze frames at segment boundaries",
+    "Motion MUST be continuous through entire segment"
+  ]
+}

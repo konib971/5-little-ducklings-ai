@@ -1,0 +1,223 @@
+{
+  "video_info": {
+    "title": "5 Little Ducklings",
+    "duration": "2:15 (135 seconds)",
+    "resolution": "1920x1080",
+    "fps": 25,
+    "style": "3D Animated, Pixar-style, child-friendly"
+  },
+
+  "characters": {
+    "mother_duck": {
+      "id": "mother_duck",
+      "type": "Main Character",
+      "description": {
+        "body": "Large white duck with plump rounded body",
+        "head": "Grey/white feathers on head, large expressive purple eyes",
+        "beak": "Orange-yellow beak",
+        "accessories": "Light blue wide-brim sun hat with yellow ribbon band, red polka-dot bandana/neckerchief",
+        "proportions": "Adult-sized, about 3x size of ducklings"
+      },
+      "personality": "Caring, maternal, sometimes worried",
+      "immutable_prompt": "Large white duck, plump body, grey-white head feathers, purple eyes, orange beak, wearing light blue sun hat with yellow ribbon, red polka-dot bandana around neck"
+    },
+
+    "duckling_type_a": {
+      "id": "duckling_yellow",
+      "type": "Main Character (appears in most scenes)",
+      "description": {
+        "body": "Small round yellow/orange body",
+        "head": "Large round head, disproportionately big compared to body",
+        "eyes": "Large green eyes with visible whites, pink/mauve eye shadow markings",
+        "beak": "Small red/orange beak",
+        "tuft": "Small yellow tuft/feather on top of head",
+        "legs": "Small orange feet"
+      },
+      "personality": "Cute, playful, curious, mischievous",
+      "immutable_prompt": "Tiny yellow duckling, oversized round head, large green eyes with pink eye markings, small red beak, yellow tuft on head, orange feet, Pixar-style cute proportions"
+    },
+
+    "duckling_variants": {
+      "note": "There are 5 ducklings total, all similar yellow/orange color with slight variations",
+      "common_traits": "All have: round body, large head, green eyes, red beak, yellow/orange coloring",
+      "distinguishing": "Slight variations in tuft shape, some have rosy cheeks, expression differences"
+    },
+
+    "baby_human": {
+      "id": "baby_human",
+      "type": "Supporting Character",
+      "description": {
+        "body": "Chubby baby/toddler body, pink skin",
+        "head": "Large round head, brown hair tuft",
+        "eyes": "Large green eyes",
+        "clothing": "Pink swim shorts with cyan waistband",
+        "accessories": "Sometimes near beach toys (swim ring, etc.)"
+      },
+      "personality": "Playful, friendly with ducklings",
+      "immutable_prompt": "Chubby animated baby, large head, green eyes, brown hair tuft, pink skin, wearing pink swim shorts with cyan band"
+    }
+  },
+
+  "environments": {
+    "pond_scene": {
+      "id": "main_pond",
+      "description": "Tranquil pond with reflective green-tinted water",
+      "elements": [
+        "Green lily pads with purple/pink lotus flowers",
+        "Brown cattails/reeds around pond edges",
+        "Rolling green hills in background",
+        "Rounded stylized green trees",
+        "Blue sky with fluffy white clouds"
+      ],
+      "color_palette": ["#90EE90", "#00CED1", "#87CEEB", "#8B4513", "#FF69B4"],
+      "lighting": "Bright, soft, even daylight, cheerful atmosphere"
+    },
+
+    "playground_scene": {
+      "id": "playground",
+      "description": "Outdoor playground area near pond",
+      "elements": [
+        "Pink inflatable water slide with green trim",
+        "Pink/yellow beach umbrella",
+        "Striped beach chair",
+        "Colorful swim ring (purple/yellow)",
+        "Bouncy pink surface (trampoline-like)"
+      ],
+      "color_palette": ["#FF69B4", "#90EE90", "#FFD700", "#9370DB"]
+    },
+
+    "bucket_hideout": {
+      "id": "bucket",
+      "description": "Yellow bucket with pink rim, used as hiding spot",
+      "purpose": "Duckling hides inside, creates peek-a-boo moment"
+    }
+  },
+
+  "scene_breakdown": {
+    "scene_1": {
+      "timestamp": "0:00-0:25",
+      "frames": ["frame_001", "frame_002", "frame_003", "frame_004", "frame_005"],
+      "location": "Pond with fountain",
+      "characters": ["duckling_yellow", "mother_duck"],
+      "action": "Introduction - duckling swimming, pink dolphin fountain spraying water",
+      "mood": "Playful, establishing"
+    },
+
+    "scene_2": {
+      "timestamp": "0:25-0:55",
+      "frames": ["frame_006", "frame_007", "frame_008", "frame_009", "frame_010"],
+      "location": "Pond wide shot",
+      "characters": ["mother_duck", "multiple_ducklings"],
+      "action": "Mother duck with ducklings swimming, ducklings spread out in pond",
+      "mood": "Family togetherness",
+      "key_moment": "frame_011 - Top-down view showing 3 ducklings swimming pattern"
+    },
+
+    "scene_3": {
+      "timestamp": "0:55-1:05",
+      "frames": ["frame_012", "frame_013"],
+      "location": "Pond to bushes transition",
+      "characters": ["duckling_yellow"],
+      "action": "Duckling floating/relaxing, then transition showing flying leaves near bush",
+      "foreshadowing": "Leaves flying suggest duckling went into bushes"
+    },
+
+    "scene_4": {
+      "timestamp": "1:05-1:25",
+      "frames": ["frame_014", "frame_015", "frame_016"],
+      "location": "Playground - bouncy surface & slide",
+      "characters": ["ducklings", "baby_human"],
+      "action": "Ducklings bouncing on pink surface, baby watches ducklings slide down water slide",
+      "mood": "High energy, fun",
+      "key_moment": "Ducklings sliding head-first down slide"
+    },
+
+    "scene_5": {
+      "timestamp": "1:25-1:40",
+      "frames": ["frame_017", "frame_018", "frame_019"],
+      "location": "Pond - bucket area",
+      "characters": ["duckling_yellow"],
+      "action": "Duckling playing with beach ball, then entering/peeking from yellow bucket",
+      "mood": "Playful, hide-and-seek"
+    },
+
+    "scene_6": {
+      "timestamp": "1:40-1:55",
+      "frames": ["frame_020", "frame_021", "frame_022"],
+      "location": "Pond - mother searching",
+      "characters": ["mother_duck", "duckling_yellow"],
+      "action": "Dark interior of bucket (duckling hiding), mother calling/searching",
+      "mood": "Slight tension, worry",
+      "emotional_beat": "Mother concerned about missing duckling"
+    },
+
+    "scene_7": {
+      "timestamp": "1:55-2:10",
+      "frames": ["frame_023", "frame_024", "frame_025"],
+      "location": "Pond reunion",
+      "characters": ["mother_duck", "duckling_yellow", "baby_human"],
+      "action": "Close-up of duckling singing, mother and baby in pond together",
+      "mood": "Happy resolution"
+    },
+
+    "scene_8": {
+      "timestamp": "2:10-2:15",
+      "frames": ["frame_026", "frame_027"],
+      "location": "Sky / Aerial pond view",
+      "characters": ["ducklings flying", "all characters in pond"],
+      "action": "Ducklings jumping/flying in sky, final aerial shot of pond with everyone",
+      "mood": "Joyful ending, celebration"
+    }
+  },
+
+  "critical_events": [
+    {
+      "event": "Duckling goes into bushes",
+      "timestamp": "~1:00",
+      "foreshadowing_frames": ["frame_012", "frame_013"],
+      "resolution": "Returns to pond"
+    },
+    {
+      "event": "Duckling hides in bucket",
+      "timestamp": "~1:30",
+      "foreshadowing_frames": ["frame_017 - bucket visible"],
+      "tension_frames": ["frame_020 - dark inside bucket"],
+      "resolution": "Found and reunited"
+    }
+  ],
+
+  "recurring_motifs": [
+    "Water reflections (present in almost every pond shot)",
+    "Lily pads and lotus flowers",
+    "Cattails/reeds framing scenes",
+    "Rolling green hills background",
+    "Pink/magenta accent colors"
+  ],
+
+  "animation_style_guide": {
+    "rendering": "3D CGI, Pixar/Illumination style",
+    "textures": "Soft, smooth, slightly glossy surfaces",
+    "colors": "Vibrant, saturated, child-friendly palette",
+    "lighting": "Soft ambient with gentle shadows, no harsh contrast",
+    "character_design": "Exaggerated cute proportions - big heads, big eyes",
+    "water": "Reflective, slightly transparent green-tinted"
+  },
+
+  "video_generation_notes": {
+    "segment_recommendations": [
+      "Segment by SCENE not by fixed time intervals",
+      "Each scene has consistent location and character set",
+      "Use scene transitions as natural break points"
+    ],
+    "character_consistency_priority": [
+      "Mother duck hat and bandana MUST be consistent",
+      "Duckling eye color (green) and tuft MUST be consistent",
+      "Baby's pink shorts MUST be consistent"
+    ],
+    "challenging_scenes": [
+      "Top-down pond view (frame_011) - unusual camera angle",
+      "Dark bucket interior (frame_020) - lighting change",
+      "Flying ducklings (frame_026) - complex motion"
+    ]
+  }
+}
